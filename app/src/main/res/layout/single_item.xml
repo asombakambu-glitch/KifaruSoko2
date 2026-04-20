@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    >
+<!--    image goes here -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="210dp"
+        android:src="@drawable/ic_launcher_background"
+        android:id="@+id/product_photo"
+        android:scaleType="centerCrop"/>
+
+<!--    product name goes here -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product name"
+        android:id="@+id/product_name"
+        android:textSize="35sp"
+        android:fontFamily="serif-monospace"
+        android:textAlignment="center"
+        android:textStyle="italic" />
+
+
+<!--    product description goes here -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="product description"
+        android:fontFamily="serif-monospace"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:id="@+id/product_description"/>
+
+<!--    product cost goes here -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product cost"
+        android:fontFamily="serif-monospace"
+        android:textStyle="bold"
+        android:id="@+id/product_cost"/>
+
+<!--    button -->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Purchase now"
+        android:textColor="#000000"
+        android:id="@+id/purchase"
+        android:fontFamily="sans-serif-black"
+        android:textSize="30sp"
+        android:backgroundTint="#78A08A"/>
+
+
+
+
+
+
+</LinearLayout>
